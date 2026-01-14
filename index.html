@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaman Senkron Transkript</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Akıllı Video Transkript Sistemi</h1>
+    <div class="video-controls">
+        <select id="videoSelector">
+            <option value="">-- Video Seçiniz --</option>
+            <option value="demo.mp4">Aktif Öğrenme (Demo)</option>
+            <option value="robotvsinsan.mp4">Robot ve İnsan Arasındaki Fark</option>
+            <option value="dominoetkisi.mp4">Domino etkisi nedir</option>
+            <option value="ikincidilöğrenimi.mp4">Erken yaşta ikinci dil öğrenimi</option>
+            <option value="kişiselgelişim.mp4">Kişisel gelişimi geliştirme süreçleri</option>
+            <option value="kitapokuma.mp4">Kitap okumanın önemi</option>
+            <option value="konuşma.mp4">Etkili konuşma yöntemleri</option>
+            <option value="nazımhikmet.mp4">Nazım Hikmet kimdir</option>
+            <option value="zaman.mp4">Zaman nedir</option>
+            <option value="bilgi.mp4">Bilgi nedir</option>
+            <option value="okuma.mp4">Okuma alışkanlığı</option>
+            <option value="öğrenmek.mp4">Öğrnme kavramı</option>
+            <option value="yazarlık.mp4">Yazarlık öğrenilir mi</option>
+        </select>
+        <button id="loadButton"> Analizi Başlat</button>
+    </div>
+</div>
+
+<div class="main-container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+        <div class="video-container">
+            <h2> Video Oynatıcı</h2>
+            <video id="video" controls>
+                <source id="videoSource" src="" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+        </div>
+        
+        <div class="summary-container">
+            <h2>Video Özeti</h2>
+            <div id="summary">Lütfen bir video seçip "Analizi Başlat" butonuna tıklayın.</div>
+        </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+        <div class="transcript-container">
+            <h2>Zaman Senkronlu Transkript</h2>
+            <div id="transcript">
+                <p class="loading">Transkript burada görünecek...</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+﻿video_id;transcript_length;summary_length;compression_ratio;important_sentence_count;coverage_score;coherence_score;notes;label
+robotvsinsan;198;52;0.263;4;0.23;4;"Verimli Sıkıştırma: 198 kelimelik dağınık bir konuşma metnini, ana fikri bozmadan 52 kelimeye indirmiş. Sıkıştırma oranı (0.26) bir özet için ""altın oran"" sayılabilir. Anlamsal Bütünlük: Orijinal metindeki ""robot-insan karşılaştırması"" girişini, videonun asıl amacı olan ""motivasyon mekanizması"" ile birleştirerek profesyonel bir dille (3. tekil şahıs) yeniden kurgulamış.Düşük Coverage Yanılgısı: Burada coverage_score (0.23) düşük görünse de, bunun sebebi modelin metni kopyalamak yerine kendi kelimeleriyle (paraphrasing) anlatmasıdır. Bu, özetin kalitesiz olduğunu değil, aksine ""extractive"" (kopyala-yapıştır) yönteminden çıkıp ""abstractive"" (anlayıp anlatma) yöntemine yaklaştığını gösterir.";1
+demo;16;26;1.625;2;0.47;4;"Sıkıştırma Hatası: Bir özetin temel kuralı, orijinal metinden kısa olmasıdır. Burada oran 1.625. Model, 16 kelimelik metni açıklamak için 26 kelime kullanarak ""özetleme"" değil ""yorumlama/genişletme"" yapmış. Bilgi Yoğunluğu: Orijinal metinde olmayan ""Videonun amacı..."", ""...vurgulamaktır"" gibi dolgu cümleleri eklenmiş. Kapsam (Coverage): 16 kelimenin sadece %47'si özette geçiyor. Bu kadar kısa bir metinde kapsama oranının 0.80+ olması beklenirdi.";0
+dominoetkisi;495;197;0.398;14;0.65;4;"İdeal Sıkıştırma: 500 kelimeye yakın, içinde hikayeler (Ray Bradbury, Edward Norton) ve bilimsel kavramlar (Kaos Teorisi) barındıran yoğun bir metni, ana fikri bozmadan %40'ın altına düşürmüş. Yüksek Kapsam: 0.65'lik kapsam puanı, özetin sadece ""ana fikri"" vermekle kalmayıp, metindeki önemli terimleri (kelebek etkisi, domino etkisi, zaman makinesi vb.) de başarıyla koruduğunu gösteriyor. Yapısal Bütünlük: Özet, nazimhikm örneğindeki gibi yarım kalmamış; giriş, gelişme ve bir sonuç cümlesiyle (""...ilham almak önemlidir"") düzgünce bitirilmiş.";1
+ikincidilöğrenimi;87;79;0.908;6;0.66;4;"Sıkıştırma Eksikliği: 0.908 gibi yüksek bir sıkıştırma oranı, özetin orijinal metnin neredeyse %91'i kadar uzun olduğunu gösterir. Etkili bir özetin bilgiyi çok daha fazla yoğunlaştırması beklenir.Metni Tekrarlama: Özet metni incelendiğinde, modelin orijinal transkriptteki bilgileri neredeyse hiç elemeden, sadece cümle yapılarını biraz düzelterek (paraphrasing) sunduğu görülmektedir. Kullanıcıya ciddi bir zaman tasarrufu sağlamamaktadır.Gereksiz Uzunluk: 87 kelimelik kısa bir transkriptin 79 kelime ile özetlenmesi, ""özetleme"" (summarization) görevinden ziyade ""metin düzenleme"" görevi gibi kalmıştır.";0
+kişiselgelişim;917;216;0.236;18;0.62;4;"Yüksek Verimlilik: 917 kelimelik çok uzun ve detaylı bir konuşma, ana fikirler korunarak yaklaşık 4 kat küçültülmüş (0.236).Yapısal Başarı: Özet; mental sağlık, fizyolojik sağlık, maneviyat, sosyallik ve hedef belirleme gibi transkriptteki 5 ana başlığı da hiyerarşik bir düzenle eksiksiz sunmaktadırKapsam ve Kalite: 0.62 kapsam puanı, bu kadar uzun bir metin için oldukça yüksektir. Model, konuşmacının ""zehirli kişisel gelişim"" uyarısı gibi kritik nüansları da özete dahil etmeyi başarmıştır.";1
+kitapokuma;303;103;0.34;8;0.66;4;"Verimli Sıkıştırma: Yaklaşık 300 kelimelik bir metni 100 kelimeye indirerek metni tam 3 kat küçültmüş. Bu, ideal bir özetleme oranıdır.Kilit Bilgilerin Korunması: Özet; beynin sol lobuyla ilgili bilimsel araştırma, Alzheimer vurgusu ve kurgu/kurgu dışı ayrımı gibi transkriptteki en can alıcı noktaları başarıyla yakalamış.Anlamlı Kapsam: 0.66'lık kapsam puanı, özetin orijinal metne sadık kaldığını ve ""uydurma"" (hallucination) içermediğini doğrular.";1
+konuşma;509;138;0.271;10;0.51;4;Yüksek Verimlilik: 500 kelimenin üzerindeki bir metni 126 kelimeye indirerek (yaklaşık 1/4 oranında) çok başarılı bir sıkıştırma yapmıştır.Metodik Özetleme: Videoda sunulan 3 yöntemi (düşündürücü sorular, aktif dinleme, ortak noktalar) başlıklar halinde ve içerikleriyle birlikte net bir şekilde sunmuştur.Dengeli Kapsam: 0.43'lük kapsam puanı, modelin metni kopyalamak yerine ana fikirleri kendi cümleleriyle sentezlediğini (abstractive summarization) göstermektedir.;1
+nazımhikmet;308;271;0.88;21;0.76;4;"Sıkıştırma Hatası: Özet metni, orijinal transkriptin %88'i kadar uzunluktadır. Bu durum, modelin bilgiyi özetlemek yerine neredeyse tüm metni kopyaladığını gösterir. Yarım Kalmış Metin: Özetin son cümlesi ""14 Temmuz 1950'de çıkan genel af yasasından"" şeklinde biterek yarım kalmıştır. Bu durum, özetin bütünlüğünü bozmaktadır.Verimsizlik: 308 kelimelik bir metni 271 kelime ile sunmak, özetleme algoritmasının temel amacı olan ""bilgiyi en az kelimeyle etkili şekilde sunma"" görevinde başarısız olduğunu kanıtlar.";0
+robotvsinsan_A;198;43;0.217;3;0.24;4;İdeal sıkıştırma oranı ve akademik dil. Ana fikirler özgün kelimelerle ifade edilmiş.;1
+robotvsinsan_B;198;87;0.439;5;0.54;4;(Geveze Hata Tipi). Sıkıştırma oranı yüksek, özetleme yetersiz.;0
+robotvsinsan_C;198;12;0.061;1;0.25;4;(Yetersiz Hata Tipi). Aşırı sıkıştırma, ana fikirlerin çoğu kayıp.;0
+robotvsinsan_D;198;39;0.197;3;0.31;1;(Yarım Kalmış Hata). Sayılar iyi olsa da içerik kesik bittiği için başarısız.;0
+dominoetkisi_A;495;47;0.095;3;0.29;4;İdeal Özet. Uzun metinde yüksek verimlilik.;1
+dominoetkisi_B;495;89;0.18;7;0.3;4;(Geveze Hata Tipi). İdeal özete göre iki kat uzun olmasına rağmen ekstra bilgi sağlamıyor.;0
+dominoetkisi_C;495;13;0.026;1;0.23;4;(Yetersiz Hata Tipi). 500 kelime için 13 kelime çok yetersiz.;0
+dominoetkisi_D;495;37;0.075;2;0.29;1;Yarım Kalmış Hata). Metrikler mükemmel olsa da içerik kesik, o yüzden 0.;0
+demo_A;16;14;0.875;1;0.31;4;Çok kısa metin. Akademik üslup korunmuş, bilgi kaybı yok.;1
+demo_B;16;23;1.438;2;0.42;4;(Geveze). Özet transkriptten daha uzun olduğu için başarısız.;0
+demo_C;16;3;0.188;1;0.67;2;Kapsam yüksek görünse de 3 kelime özet için yetersiz ve tutarsız.;0
+demo_D;16;9;0.562;1;0.5;1;(Yarım Kalmış). Anlam bütünlüğü sağlanamadığı için başarısız.;0
+ikincidilöğrenme_A;87;39;0.448;2;0.32;5;Hem akademik dil korunmuş hem de teknik detaylar (3 yaş sınırı) kapsanmış.;1
+ikincidilöğrenme_B;87;83;0.954;5;0.57;4;Özetleme yapılmamış, metin kopyalanmış.;0
+ikincidilöğrenme_C;87;4;0.046;1;0.25;2;Özet yerine başlık seviyesinde kısa ve tutarsız çıktı.;0
+ikincidilöğrenme_D;87;25;0.287;1;0.26;1; Metrikler yanıltıcı derecede iyi ama içerik kesik.;0
+kişiselgelişim_A;917;49;0.053;3;0.44;4;Uzun metinde ana fikirleri %5 yer kaplayacak şekilde başarıyla özetlemiş.;1
+kişiselgelişim_B;917;65;0.071;6;0.56;4;apsam yüksek ama akademik özden uzaklaşıp örneklere odaklanmış.;0
+kişiselgelişim_C;917;12;0.013;1;0.5;4;900+ kelime için 12 kelime sadece başlık seviyesindedir, bilgi kaybı çok yüksektir.;0
+kişiselgelişim_D;917;25;0.027;1;0.46;1;Sayısal değerler çok yüksek olsa da içerik kesik olduğu için başarısız.;0
+nazımhikmet_A;308;41;0.133;2;0.16;5;Whisper hatalarına rağmen akademik dili koruyan yüksek verimli özet.;1
+nazımhikmet_B;308;62;0.201;5;0.48;4;Kapsam yüksek olsa da özetleme verimliliği düşük.;0
+nazımhikmet_C;308;6;0.019;1;0.5;2;Aşırı kısalık bilgi kaybına ve tutarsızlığa yol açmış.;0
+nazımhikmet_D;308;26;0.084;1;0.24;1;;0
+konuşma_A;509;32;0.063;2;0.16;4;"Modelin $0.06$ gibi çok düşük bir oranı ""hata"" değil ""başarı"" olarak kodlamasını sağlar.";1
+konuşma_B;509;95;0.187;7;0.56;4;Kapsam yüksek olsa da sıkıştırma verimliliği düşük olduğu için başarısız kabul edildi.;0
+konuşma_C;509;4;0.008;1;0.25;2;;0
+konuşma_D;509;21;0.041;1;0.52;1;Kelime sayısı fazla olsa bile (avg_len > 18 olsa bile), fonksiyonun en başındaki noktalama kontrolüne takılıp doğrudan 1 puan üretmesi.;0
+226o4skkmz2suqc5atws3w2rhkm6oxwx;4225;655;0,155;30;1;5;;1
+22a2gebrtcfu7qkzodo6eizr5nipds7x;3338;412;0,123;17;1;5;;1
+22pcahnzmy6uot3drh5vwv4v74rrtbda;5797;875;0,151;44;1;5;;1
+237iht3smzgkxqllz5nyrxo5oyptjydz;1661;221;0,133;12;1;5;;1
+23qpumme6dzg7wvofrs76wucmbzcej3g;4778;686;0,144;29;1;5;;1
+23scw2qfu5mfgu3zzy4vbhhntb23ymni;3584;380;0,106;13;1;5;;1
+24mvsvpvo23bxegzhrzinaknobskmgj2;4508;821;0,182;36;1;5;;1
+24pk6ibgj4atzbkfstbna34ykbga6tmf;1008;110;0,109;3;1;5;;1
+25a7l4hyui4zuwg4kotwfuxkeevij2ao;5856;934;0,159;49;1;5;;1
+25zjhdpp5enhvadhmiyrst4552j6rtjk;4373;468;0,107;22;1;5;;1
+26j4hkc4tsqtis5fdwtsfmhkjxuh2jk7;2237;433;0,194;19;1;5;;1
+276oudqv3vmz2uyhsiw2hqsmkwmx55l2;687;75;0,109;4;1;5;;1
+27ixqt5ad5pc3otvhisouptk6savwszv;1131;197;0,174;10;1;5;;1
+27zzs66ipnq3ai4a4zvjujjhi3vffjtk;2742;436;0,159;23;1;5;;1
+2apwlr2fyljevz5delkcnniamabn4puv;2550;330;0,129;15;1;5;;1
+2arkcdy7jza4nza4qqymbciccdpcbsms;2686;278;0,103;13;1;5;;1
+2b3ptg2bpfxc2kewgsrksvs7j6qzyuk2;5022;960;0,191;52;1;5;;1
+2bafvf4ywrr4olyr3wswvsxu6kx27q3t;3212;570;0,177;31;1;5;;1
+2bww4vgxrtg5co6z72g2qjxks54bc4jl;1884;310;0,165;17;1;5;;1
+2dlyfpmzeihryaic4l7dwenw7pfykpxr;2077;344;0,166;17;1;5;;1
+2gvlgqjzvfrzqmmy5fkjrf7vp5bjqjiw;3338;616;0,185;28;1;5;;1
+2gyhchc3uam7sthi6sgdf72w6pe2dj6d;2703;412;0,152;19;1;5;;1
+2iwttulczioe4y44hezzgdlvmggw7zcy;3439;600;0,174;30;1;5;;1
+2j553zz3bkdr6iubfypc3f66nt3lcc2w;3604;422;0,117;23;1;5;;1
+2jxbwtxmzhgxrjjhcvil5ldrs6rzo4vn;1382;262;0,19;10;1;5;;1
+2kr66jwinca2dhevbkzb4eozf5s5pey5;3757;511;0,136;23;1;5;;1
+2msciyj5d3iqgwwrv276kmn4q3rysnox;5828;598;0,103;32;1;5;;1
+2nipdiz45xnkxmz4xu2sn4cit3rcp3h6;3836;744;0,194;35;1;5;;1
+2nolwhmvms6prlh6e5aaoyagutd5sq63;2785;299;0,107;15;1;5;;1
+2o3k6fannfkw3pb2uyh7beck76wtfbmv;3503;643;0,184;26;1;5;;1
+2p5absgwanhwzoosiq2nfz5mh2mjapks;4807;753;0,157;26;1;5;;1
+2pelbsz6mjt62d3o4ydnmebg647oe4ka;3659;494;0,135;22;1;5;;1
+2puoodrorrlnt7ui4sxw2k5ugkdntt5q;4249;836;0,197;45;1;5;;1
+2q6mbuwwskgon7xtunvxye4duiujmqzw;1818;249;0,137;10;1;5;;1
+2r7rsncvv2b22ysm7lrpwhbtg7cxgmt5;3673;447;0,122;18;1;5;;1
+2rdvvpvx55triwxchyztxhiqlpuj6gzq;2334;247;0,106;13;1;5;;1
+2rzu5dyfjuk2xzmd2lqcxqa2xbi7bds3;2001;340;0,17;14;1;5;;1
+2skzhgalnyhhymnopuc3f2usea434xtd;2012;273;0,136;12;1;5;;1
+2ucy7efexdle5apavmswez2hnxhvnlr5;2980;579;0,194;22;1;5;;1
+2ulhx6xmrluepqok3k7pmcdhm4y7csmz;5661;923;0,163;37;1;5;;1
+2w2mao5ozusbltev3rubwjswzzfqyyyy;1122;139;0,124;7;1;5;;1
+2w7dtgtywhtt4wv4mwucbagc2naaox4g;355;40;0,113;2;1;5;;1
+2wakmgls5pnrm5edw5w7frbfufnnyubz;2463;404;0,164;19;1;5;;1
+2wsr7kxehse5xq3czqzbseel52gyoss3;1951;286;0,147;14;1;5;;1
+2wtkfgnf4sf3i7uzg5mris5bzjaatfe6;2124;387;0,182;18;1;5;;1
+2wzyoivlbvbtbn6efppe56obuguwr6jy;1524;200;0,131;8;1;5;;1
+2x3c74rfcogszyhan4oqpu7g4uk32n7v;2112;248;0,117;13;1;5;;1
+2xbpdqf6vlks27ivaqlwzb6az2sfqhmq;3199;581;0,182;24;1;5;;1
+2xv3oqfti33busd7goii33xtmwz4p44d;2115;258;0,122;12;1;5;;1
+2z74twiqrnssbniltayrxf7pkqihfzop;3253;469;0,144;22;1;5;;1
+22tt6hfhftstadva3acw63mvlch7sylg;6093;26;0,004;2;0,91;1;;0
+24pz57qr3ji2oss3x6ax77bx6iiwyaw3;1651;257;0,156;15;1;1;;0
+26fnjr2cegdtayw4ojobl5spbbqtx6tm;1848;524;0,284;28;1;1;;0
+27awswmsfc3mslpffkfj374mkz47ux3m;1380;561;0,407;33;1;4;;0
+2leu7jwij6kgtfebhm52fgbdmr3d7qld;4359;142;0,033;3;1;1;;0
+2lyltmtrncy5b5dngbpil3osws5huveh;934;194;0,208;12;1;1;;0
+2oblcyc64lc533xfx3mhmev7fafojjsn;2817;472;0,168;24;1;1;;0
+2od2g47ecthx54d5r6tniihkgq4pibp5;1213;254;0,209;12;1;1;;0
+2r42d7vapqlr23gsttftwvpovhptljg2;5811;1532;0,264;91;0,95;1;;0
+2slkaf33j7iihgs5bz27egh72f7sqnf2;3059;316;0,103;19;1;1;;0
+2stxclayi47e5qqpm2nxwey6bf2lvnd2;4046;81;0,02;5;1;1;;0
+2whtir7uqk4p4eq6kd57l3ooqx423szr;6384;1055;0,165;52;0,82;1;;0
+2x2j2unhs5n6qux2wt4yanfxjgeksz2o;6283;537;0,085;33;0,91;1;;0
+2x6fgyftz34hjaalv2sydxouwaklded2;6112;731;0,12;40;0,99;1;;0
+2xhxdrdnzopdrmbs3a7z6osxvltyanwg;4986;24;0,005;3;1;1;;0
+2xns7asydvc64riexinehwzkytwxq343;1743;490;0,281;20;1;1;;0
+2xtntubwaiddjxsayerzl32gc7frnbwd;2277;87;0,038;4;1;1;;0
+2z4zj3bryawha67zpwhfetulh5bzqnu4;5878;1052;0,179;69;0,9;1;;0
+35rpe2b2eibhhmoslvv2h2ncas3huidk;2581;20;0,008;1;1;1;;0
+36wk7wiodvtjkbay4ikezsf2lykxoyuf;1448;612;0,423;28;1;5;;0
+3abaqglewfzgms4wgqyvhweo2uopudkd;3013;477;0,158;36;1;1;;0
+3adggbdlecth52wyalxm2dxqzvr7bxeb;2225;502;0,226;23;1;1;;0
+3bjq6dpjapeglyr36eciymre2r3thiyk;2556;650;0,254;28;1;1;;0
+3csidyrmpioevfgyiji3hk6wfgit4nxt;2526;481;0,19;23;1;1;;0
+3dginlkwkszul6qfthyi3bhqwd4mftk5;2488;312;0,125;17;1;1;;0
+3dt3p5lk3jtbiqseyui7eewevhnctum6;2098;301;0,143;26;1;1;;0
+3dvsnuogywzkf3pg3get7e3lxhrwzjyj;4182;206;0,049;15;1;1;;0
+224h2bxcvprtcadbjjjs63nfry4xpf5e;2558;157;0,061;9;1;4;;1
+22clg4hli5igeiug27s5kosd6fuokhgh;2930;213;0,073;11;1;5;;1
+22n53afygku5hhxs2ulyvzloba4yzhck;6422;465;0,072;26;0,81;4;;1
+22sptgvvi5n544nopmxi5kfxkz56zxnr;3579;334;0,093;22;1;4;;1
+24pzpt7ajse2yvygk3fj4iqkdhkak7vl;2273;199;0,088;6;1;5;;1
+25mlulhqzkhmmgdm5zgqd4dv5sldxmms;6051;444;0,073;21;0,97;5;;1
+25xxu7aeb7flmz37bp3mgsuspqle7tq2;5644;554;0,098;17;1;5;;1
+26cv63ifeiwouwqaobhb62h27pkrhksd;5920;523;0,088;30;1;4;;1
+26yyoobqe7tbkthg6ok5pgzyrebiepjr;995;56;0,056;2;1;5;;1
+27kmuxey3smqcdhmgper6km2mqrhmlww;5994;588;0,098;36;0,84;4;;1
+27n5xyu4n36dnbzdmwxqyj3daus77ezg;1555;103;0,066;4;1;5;;1
+27sqwe343ljbfgp6fu7bpsezuprzji7t;2248;217;0,097;8;1;5;;1
+27xn3vzdz6xkvkhfzhuspkdpe5sb4qyo;5963;398;0,067;33;1;4;;1
+27ytdopwnb7xul5ikv5wstdg6cf2oa2a;3754;212;0,056;11;1;5;;1
+2aalfautqqa3l22ahaaxlw7vqb2wy3gi;6080;528;0,087;31;1;4;;1
+2ad5b6stmk2y7ibpcg3gx6dorp3rzuyl;5389;535;0,099;37;1;4;;1
+2aslj7uizrduujy3nvhlg3lo6itfmgzr;2523;232;0,092;10;1;5;;1
+2bhhnf5vjcs64oszsk6yictcym3vhllc;5913;511;0,086;25;0,94;5;;1
+2bi4ha2ejr4or42riqxqpyyp4nyr6q2l;5430;390;0,072;24;1;4;;1
+2bvkutjqtww6qzd36cdw3wjfffwlcdu6;2659;172;0,065;9;1;5;;1
+2clkop2mg2uat5ei4qxe2pu6acmpqav5;3136;294;0,094;13;1;5;;1
+2czzrmjabcgxjh6a36gxjccobhwmb7ln;3191;202;0,063;14;1;4;;1
+2dctdicq2b5xd4sids5qinipzauaoc2o;3459;330;0,095;28;1;4;;1
+2dl7lquiqxytt7hnjp22m2aco66nhufl;6414;531;0,083;32;0,95;4;;1
+2dyxxcc4j74pjwqxxs5htfvlpuvfcch7;6050;341;0,056;21;0,94;4;;1
+2egisc5mn6gpokhaej2lnxwuxdxhvcxe;6177;426;0,069;20;0,97;5;;1
+2eijoi2epqitbqjra6afxklnqdmp33me;2631;195;0,074;10;1;5;;1
+2ejzftmds56zuumcjduvk6ka2jjv24ch;3563;254;0,071;14;1;4;;1
+2em23j7ocxsqyaopdxk44mi26ofbjdpe;6411;569;0,089;29;0,98;5;;1
+2epb24vwdxp3d6rngbq72r6tedboazsa;1514;126;0,083;8;1;4;;1
+2ey66aphggcbptctdhbmzwj65akwuics;6375;597;0,094;48;1;4;;1
+2fbp6ydbjjvj3m55mik3orpjb7qbszuy;6097;507;0,083;31;0,99;4;;1
+2fia64f2ielbw4fezhqhc32k5sgj36qx;5872;323;0,055;24;0,97;4;;1
+2fkxmal4akv6eqwhufbva42jlfmqi2jo;2305;214;0,093;10;1;5;;1
+2fm2fpozghe3evn5vi4oapom5rbdqurz;353;24;0,068;2;1;4;;1
+2fp4ci74rsc4ujlslgggvvzuvwiuea5i;400;31;0,077;2;1;4;;1
+2fu52lgj2pjkaw7yo5mzmw5mdyo4yhli;6274;438;0,07;36;0,92;4;;1
+2fzxjkuy655kwjclufiixnshgitdqwlg;1895;103;0,054;6;1;4;;1
+2g73vz2ybilugmondb5qdx7hzn73crci;5533;348;0,063;14;1;5;;1
+2ghpkjyoz43dtmtrlkmzvn5ro3ik5gjo;4519;265;0,059;11;1;5;;1
+2gqasexfecmrazte4tnk7spx446lkpso;3112;161;0,052;6;1;5;;1
+2h2dtfnwiepe6joclq7itys3ge72hmbh;4285;305;0,071;14;1;5;;1
+2hddwkchbuaa5iz4dcprw3woqazo7vjr;3676;257;0,07;14;1;4;;1
+2hl4ara3555ihpn6uqdm5i7z4vw5kcaf;3504;253;0,072;16;1;4;;1
+2hnmdpfxy62udryet232krs76akp44pl;3993;246;0,062;9;1;5;;1
+2ium5awcgzohtn5inavmwe42wcflbq7u;2359;235;0,1;15;1;4;;1
+2jhjsu6smt7nmigjmxgxpytzqusw7ix4;4177;308;0,074;20;1;4;;1
+2jr4gsr5aj7fnn7iaghufeu6uliv325d;383;33;0,086;1;1;5;;1
+2jthelsudubkzta5frhi7cg6wz5rn4bf;5676;565;0,1;30;0,97;5;;1
+2k5d3ibwjkzcm6iny6l55jnto7mdzga2;2722;171;0,063;10;1;4;;1
